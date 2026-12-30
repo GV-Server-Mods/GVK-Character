@@ -26,4 +26,4 @@ Triggers, loaded only when your task hits them:
 
 ## Design and reference files
 
-Keep design notes, tool data, final renders, icons and reference images up to about 5 MB each in `Docs/design/<item>/`; put bigger sources in `C:\Users\blayl\source\reference\GVK-Character\<item>\` and link them from the design doc, never only in a session scratchpad. Full rule: `~/.agents/AGENTS.md` §7.
+Keep design notes, tool data, final renders, icons and reference images up to about 5 MB each in `Docs/design/<item>/`; put bigger sources in `C:\Users\blayl\source\reference\GVK-Character\<item>\` and link them from the design doc, never only in a session scratchpad. Full rule: `~/.agents/owner-rules/design-files.md`.
